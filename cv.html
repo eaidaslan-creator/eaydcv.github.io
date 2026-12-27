@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eayd Aslan Nasser Ali | Portfolio CV</title>
+  <style>
+    :root {
+      --bg: #0b1017;
+      --card: #121a24;
+      --card-border: #243447;
+      --text: #eef3f8;
+      --muted: #9fb0c3;
+      --accent: #2dd4bf;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 36px 18px 70px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, #131d29 0%, #0e151f 100%);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 34px;
+      margin-bottom: 28px;
+    }
+
+    .tag-pill {
+      display: inline-block;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.85rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(45, 212, 191, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      margin-bottom: 12px;
+      text-transform: capitalize;
+    }
+
+    .bio {
+      color: var(--muted);
+      font-size: 1rem;
+      max-width: 760px;
+      margin-bottom: 20px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--card-border);
+      color: var(--text);
+      background: var(--card);
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #06201c;
+      border-color: var(--accent);
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--card-border);
+      color: var(--accent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+    }
+
+    .card p,
+    .card li {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+    }
+
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .stack span {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 36px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="tag-pill">Cybersecurity Student &amp; Lab Instructor</div>
+      <h1>Eayd Aslan Nasser Ali</h1>
+      <p class="bio">
+        Cybersecurity undergraduate at Twintech International University (expected 2028) and university lab
+        instructor in Sana'a, Yemen. I combine penetration testing and vulnerability discovery with low-level
+        systems programming (8086 Assembly and C++) and relational database design, while teaching practical
+        Linux and computing labs.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Projects</a>
+        <a class="btn" href="mailto:eaidaslan@gmail.com">eaidaslan@gmail.com</a>
+        <a class="btn" href="https://github.com/eaidaslan" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </header>
+
+    <section id="education">
+      <h2>Education &amp; Experience</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>B.Sc. in Cybersecurity</h3>
+          <p>Twintech International University — Expected Graduation: 2028 (Sana'a, Yemen).</p>
+        </div>
+        <div class="card">
+          <h3>University Lab Instructor</h3>
+          <p>Practical courses in Computer Fundamentals, Operating Systems, Linux CLI, Microsoft Word, and PowerPoint.</p>
+        </div>
+        <div class="card">
+          <h3>Languages &amp; Diplomas</h3>
+          <ul>
+            <li>English: 2-year study with Diploma (plus TOEFL)</li>
+            <li>French: Diploma</li>
+            <li>Arabic: Native</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Security &amp; Systems</h3>
+          <p>Penetration testing, vulnerability discovery, OSINT workflows, Kali Linux &amp; Windows dual-boot, Linux CLI.</p>
+        </div>
+        <div class="card">
+          <h3>Programming</h3>
+          <p>8086 Assembly (emu8086), C++ (pointers, linked lists, queues), Java (OOP &amp; JavaFX), HTML &amp; CSS.</p>
+        </div>
+        <div class="card">
+          <h3>Databases &amp; Design</h3>
+          <p>Relational database schemas, SQL, barcode-driven record systems, structured handouts, graphic design.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>JavaFX Encryption Simulator</h3>
+          <p>Team cryptography project where I implemented the Caesar and XOR cipher modules using Java OOP interfaces.</p>
+          <div class="stack"><span>Java</span><span>JavaFX</span><span>Crypto</span></div>
+        </div>
+        <div class="card">
+          <h3>8086 Assembly Utilities</h3>
+          <p>File signature scanner for executable headers and an inventory/sales simulation program in emu8086.</p>
+          <div class="stack"><span>8086 ASM</span><span>emu8086</span></div>
+        </div>
+        <div class="card">
+          <h3>Cyber Attack &amp; Incident Database</h3>
+          <p>Relational database schema designed to track cyberattacks, threats, and security incidents.</p>
+          <div class="stack"><span>SQL</span><span>Schema Design</span></div>
+        </div>
+        <div class="card">
+          <h3>C++ Data Structures &amp; Mall DB</h3>
+          <p>Polynomial arithmetic via singly linked lists, circular queue, and an automated barcode-scanning mall database.</p>
+          <div class="stack"><span>C++</span><span>Linked Lists</span><span>Databases</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Contact: <a href="mailto:eaidaslan@gmail.com">eaidaslan@gmail.com</a> &bull;
+      GitHub: <a href="https://github.com/eaidaslan" target="_blank" rel="noreferrer">github.com/eaidaslan</a>
+    </footer>
+  </div>
+</body>
+</html>
